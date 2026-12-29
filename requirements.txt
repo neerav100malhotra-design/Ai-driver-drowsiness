@@ -1,0 +1,14 @@
+# Demo dependencies (detector runs on EAR/MAR geometry without CNN models).
+# Versions pinned to a mutually compatible set for Python 3.12 so that
+# `pip install -r requirements.txt` resolves quickly and reproducibly.
+opencv-python==4.10.0.84
+opencv-contrib-python==4.10.0.84
+mediapipe==0.10.18
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.2
+# playsound is optional: only used if you add a custom alarm.wav (on Windows the
+# inbuilt winsound beep is used otherwise, so the demo works without it).
+# Only needed to TRAIN the CNNs (train_eye_model.py / train_yawn_model.py),
+# not to run the demo, which falls back to EAR/MAR geometry without .h5 models:
+# tensorflow
